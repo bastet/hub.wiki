@@ -1,0 +1,4 @@
+- Use [Iron](https://github.com/iron/iron)?
+  - Node style webserver, has a lot of middleware [available](https://github.com/iron/common). Long term this is probably going to be better than rustful which isn't so extensible
+- Travis (Linux), Appveyor (Windows)
+- Cross compile to rpi, what do we need to achieve this?
